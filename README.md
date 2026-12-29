@@ -1,5 +1,7 @@
 # HemoDyn-AI
 
+> **This is the first version, kept for the record.** Current work is in [HemoDyn-Ai-v2](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2).
+
 [![Release](https://img.shields.io/badge/release-v1.0.0-blue.svg)](https://github.com/z5rcnws7bz-eng/HemoDyn-Ai/releases)
 [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11-brightgreen.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
